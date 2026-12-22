@@ -305,3 +305,11 @@ footer > a:last-child:hover { color: var(--green); }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Quantum credential progression */
+.quantum-credentials .credential-description { margin-top: 10px; font: 12px/1.6 var(--sans, system-ui); letter-spacing: 0; }
+.quantum-certificate-links { display: grid; gap: 8px; margin-top: 16px; }
+.quantum-credentials .quantum-certificate-links a { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; margin: 0; border: 1px solid var(--line); border-radius: 10px; }
+.quantum-certificate-links a:hover, .quantum-certificate-links a:focus-visible { border-color: var(--line-strong); background: rgba(85,242,170,.06); }
+.quantum-certificate-links strong { display: block; font-size: 11px; }
+.quantum-certificate-links small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; line-height: 1.4; }
